@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">RestaurantPedidos</string>
+    <string name="descripcion_logo_restaurant">Logo del restaurante</string>
+    <string name="descripcion_imagen_platillo">Imagen del platillo</string>
+    <string name="titulo_pedidos">Pedidos Mesa 1</string>
+    <string name="subtitulo_tabla">Tabla inicial de platos y categorias</string>
+    <string name="pastel_de_choclo">Pastel de Choclo</string>
+    <string name="precio_pastel">Precio unitario: $12.000</string>
+    <string name="hint_cantidad_pastel">Cantidad de Pastel de Choclo</string>
+    <string name="subtotal_pastel">Subtotal Pastel de Choclo</string>
+    <string name="cazuela">Cazuela</string>
+    <string name="precio_cazuela">Precio unitario: $10.000</string>
+    <string name="hint_cantidad_cazuela">Cantidad de Cazuela</string>
+    <string name="subtotal_cazuela">Subtotal Cazuela</string>
+    <string name="incluir_propina">Agregar propina del 10%</string>
+    <string name="total_sin_propina">Total sin propina</string>
+    <string name="monto_propina">Monto propina</string>
+    <string name="total_con_propina">Total con propina</string>
+    <string name="hint_cantidad_generica">Cantidad</string>
+    <string name="subtotal_generico">Subtotal</string>
+    <string name="formato_precio">Precio: %1$s</string>
+    <string name="formato_categoria">Categoria: %1$s</string>
+</resources>
